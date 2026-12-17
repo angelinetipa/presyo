@@ -8,32 +8,32 @@ A small data pipeline that tracks what the Philippine peso is worth, every day, 
 
 <!-- PRESYO:START -->
 
-**Latest rates — 16 Dec 2026**
+**Latest rates — 17 Dec 2026**
 
 | Currency | Pesos per unit |
 |---|---|
-| AED | 17.4271 |
-| CAD | 44.3771 |
-| GBP | 82.1727 |
-| HKD | 8.1694 |
-| JPY | 0.3954 |
-| SAR | 17.0669 |
-| SGD | 49.2268 |
-| USD | 64.0009 |
+| AED | 17.4501 |
+| CAD | 44.3042 |
+| GBP | 81.8058 |
+| HKD | 8.1793 |
+| JPY | 0.3953 |
+| SAR | 17.0895 |
+| SGD | 49.1680 |
+| USD | 64.0857 |
 
-**128 days collected** (06 Aug 2026 → 16 Dec 2026) · 979 rows
+**129 days collected** (06 Aug 2026 → 17 Dec 2026) · 987 rows
 
 **Recent runs**
 
 | Started | Status | Read | Loaded | Rejected |
 |---|---|---|---|---|
+| 17 Dec 2026 07:12 UTC | PASS | 8 | 8 | 0 |
 | 16 Dec 2026 12:19 UTC | PASS | 8 | 8 | 0 |
 | 15 Dec 2026 20:16 UTC | PASS | 8 | 8 | 0 |
 | 14 Dec 2026 15:33 UTC | PASS | 8 | 8 | 0 |
 | 13 Dec 2026 14:23 UTC | PASS | 8 | 8 | 0 |
-| 12 Dec 2026 15:33 UTC | PASS | 8 | 8 | 0 |
 
-<sub>Updated automatically by the daily workflow · 16 Dec 2026 12:19 UTC</sub>
+<sub>Updated automatically by the daily workflow · 17 Dec 2026 07:12 UTC</sub>
 
 <!-- PRESYO:END -->
 
