@@ -12,14 +12,14 @@ A small data pipeline that tracks what the Philippine peso is worth, every day, 
 
 | Currency | Pesos per unit |
 |---|---|
-| AED | 17.4577 |
-| CAD | 44.6785 |
-| GBP | 81.9514 |
-| HKD | 8.1797 |
-| JPY | 0.3959 |
-| SAR | 17.0969 |
-| SGD | 49.3515 |
-| USD | 64.1134 |
+| AED | 17.4560 |
+| CAD | 44.6782 |
+| GBP | 81.9856 |
+| HKD | 8.1788 |
+| JPY | 0.3960 |
+| SAR | 17.0952 |
+| SGD | 49.3561 |
+| USD | 64.1071 |
 
 **131 days collected** (06 Aug 2026 → 19 Dec 2026) · 1,000 rows
 
@@ -27,13 +27,13 @@ A small data pipeline that tracks what the Philippine peso is worth, every day, 
 
 | Started | Status | Read | Loaded | Rejected |
 |---|---|---|---|---|
+| 26 Dec 2026 07:12 UTC | PASS | 8 | 8 | 0 |
 | 25 Dec 2026 07:38 UTC | PASS | 8 | 8 | 0 |
 | 24 Dec 2026 07:21 UTC | PASS | 8 | 8 | 0 |
 | 23 Dec 2026 07:10 UTC | PASS | 8 | 8 | 0 |
 | 22 Dec 2026 07:29 UTC | PASS | 8 | 8 | 0 |
-| 21 Dec 2026 07:12 UTC | PASS | 8 | 8 | 0 |
 
-<sub>Updated automatically by the daily workflow · 25 Dec 2026 07:38 UTC</sub>
+<sub>Updated automatically by the daily workflow · 26 Dec 2026 07:13 UTC</sub>
 
 <!-- PRESYO:END -->
 
